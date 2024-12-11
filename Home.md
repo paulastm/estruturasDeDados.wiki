@@ -57,6 +57,7 @@ Exemplo de Saída:
 #include <iostream>
 using namespace std;
 //observe o escopo de variáveis
+//exemplo de procedimento: não retorna valor
 void imprime (int n) {
 	for (int i=1; i<=n; i++)
 		cout<<i<<" ";
