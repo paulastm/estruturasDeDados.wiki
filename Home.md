@@ -12,4 +12,24 @@ Saída:
 * Resultado da operação escolhida sob os fatoriais de cada número.
 
 OBS 1: A divisão deverá sempre resultar em inteiro.
+```c++
+#include <iostream>
+using namespace std;
 
+int fatorial (int n) {
+	int fat=1;
+	for (int i=2; i<=n;i++)
+		fat*=i;
+	return fat;
+}
+int main () {
+	int n1, n2, total;
+	char operador;
+	cin>>n1>>operador>>n2;
+	if (operador=='+')
+		total = fatorial(n1) + fatorial (n2);
+	//completar com as outras operações
+	cout<<total;
+	return 0;
+}
+```
