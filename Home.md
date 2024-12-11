@@ -44,7 +44,7 @@ Saídas:
 N linhas contendo cada uma uma sequência numérica correspondente ao valor da linha.
 
 Exemplo de Entrada:
-5
+<p>5
 
 Exemplo de Saída:
 <p>1
