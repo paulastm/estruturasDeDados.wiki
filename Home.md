@@ -52,3 +52,22 @@ Exemplo de Saída:
 <p>1 2 3
 <p>1 2 3 4
 <p>1 2 3 4 5
+
+```c++
+#include <iostream>
+using namespace std;
+//observe o escopo de variáveis
+void imprime (int n) {
+	for (int i=1; i<=n; i++)
+		cout<<i<<" ";
+	cout<<endl;
+}
+
+int main () {
+	int n;
+	cin>>n;
+	for (int i=1; i<=n; i++)
+		imprime(i);
+	return 0;
+}
+```
