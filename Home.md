@@ -33,3 +33,22 @@ int main () {
 	return 0;
 }
 ```
+
+2. Faça um programa que receba um número inteiro n e imprima uma pirâmide contendo n linhas e em cada uma deve conter uma sequência numérica até o número que represente o valor da linha.
+O **subprograma** deverá imprimir apenas uma linha por vez. Ou seja, é necessário que o subprograma seja chamado toda vez que for imprimir uma nova linha.
+
+Entradas:
+Número inteiro informando a quantidade de linhas
+
+Saídas:
+N linhas contendo cada uma uma sequência numérica correspondente ao valor da linha.
+
+Exemplo de Entrada:
+5
+
+Exemplo de Saída:
+<p>1
+<p>1 2
+<p>1 2 3
+<p>1 2 3 4
+<p>1 2 3 4 5
