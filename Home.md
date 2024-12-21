@@ -72,3 +72,8 @@ int main () {
 	return 0;
 }
 ```
+
+## Tópico: TAD: registro (struct)
+1. Exemplo de criação de um struct país.
+
+2. Exemplo de um vetor de países (vetor de struct).
