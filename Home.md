@@ -75,12 +75,15 @@ int main () {
 
 3. Faça um programa que mostre o preﬁxo (letras iniciais) ou o suﬁxo (letras ﬁnais) de uma palavra. O programa deve receber na entrada padrão uma palavra, uma letra para o usuário indicar a operação desejada (P para preﬁxo ou S para suﬁxo) e um número indicando a quantidade de letras desejadas para formar o preﬁxo ou suﬁxo (cada dado de entrada em uma linha). O programa deverá possuir uma função para encontrar o preﬁxo e
 outra função para encontrar o suﬁxo. Já o subprograma principal deve ter todas as operações de entrada e saída e utilizar as funções citadas.
+
 Entradas:
 1. Palavra a ser veriﬁcada.
 2. Opção desejada (P ou S).
 3. Quantidade de letras para formar o preﬁxo ou o suﬁxo (no máximo 3).
+
 Saídas:
 1. O preﬁxo ou o suﬁxo da palavra (as letras devem ser exibidas sem espaços).
+
 ```c++
 string prefixo(string palavra, int n) {
 	string saida="";
