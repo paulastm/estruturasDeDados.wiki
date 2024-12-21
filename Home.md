@@ -76,4 +76,30 @@ int main () {
 ## Tópico: TAD: registro (struct)
 1. Exemplo de criação de um struct país.
 
+```c++
+#include <iostream>
+using namespace std;
+struct pais {
+	string nome;
+	int populacao;
+};
+int main () {
+	//declarar uma variável p1 do tipo pais;
+	pais p1;
+	
+	//entrada de dados variavel.campo;
+	cout<<"Digite o nome e populacao do pais ";
+	cin>>p1.nome;
+	cin>>p1.populacao;
+	
+	//imprima os dados lidos
+	
+	return 0;
+	
+}
+```
 2. Exemplo de um vetor de países (vetor de struct).
+
+```c++
+
+```
