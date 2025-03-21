@@ -175,9 +175,9 @@ int main () {
 }
 ```
 
-## Tópico: algumas funções para lista encadeada
+## Tópico: algumas funções para lista encadeada (você pode acrescentar outras)
 ```
-
+//considere as structs seguintes:
 struct no {
       char  dado; 
       no *prox; //eh um ponteiro
@@ -189,6 +189,7 @@ struct Lista {
 	
 };
 
+//lista com ponteiro para inicio e fim
 void cria (Lista *L){
 	L->inicio=NULL;
 	L->fim=NULL;
@@ -230,17 +231,6 @@ void imprimir(Lista *L) {
 		cout<<aux->dado<<endl;
 		aux=aux->prox;
 	}
-}
-
-int tamanho(Lista *L) {
-	no* aux;
-	int contador=0;
-	aux=L->inicio;
-	while (aux != NULL) {
-		contador++;
-		aux=aux->prox;
-	}
-	return contador;
 }
 
 void uniao (Lista *l1, Lista *l2, Lista *l3) {
