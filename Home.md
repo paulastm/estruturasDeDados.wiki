@@ -174,3 +174,90 @@ int main () {
 	return 0;	
 }
 ```
+
+## Tópico: algumas funções para lista encadeada
+```
+
+struct no {
+      char  dado; 
+      no *prox; //eh um ponteiro
+};
+
+struct Lista {
+	no *inicio;
+	no *fim; 
+	
+};
+
+void cria (Lista *L){
+	L->inicio=NULL;
+	L->fim=NULL;
+}
+
+void inserirFim (Lista *L, char info) {
+	no *novo = new no;
+	novo->dado=info;
+	novo->prox=NULL;
+	
+	if (L->inicio != NULL) { //lista contem elementos
+		L->fim->prox=novo;
+	} else { 	//neste caso, lista está vazia
+		L->inicio=novo;
+	}
+	
+	L->fim=novo;
+	
+}
+
+void inserirInicio (Lista *L, char info) {
+	//criar o nó
+	no *novo = new no;
+	novo->dado=info;
+	
+	if (L->inicio==NULL) {//lista vazia
+		novo->prox=NULL;
+		L->fim=novo;
+	} else { //neste caso, a lista não está vazia
+		novo->prox=L->inicio;
+	}
+	L->inicio=novo;
+}
+
+void imprimir(Lista *L) {
+	no* aux;
+	aux=L->inicio;
+	while (aux != NULL) {
+		cout<<aux->dado<<endl;
+		aux=aux->prox;
+	}
+}
+
+int tamanho(Lista *L) {
+	no* aux;
+	int contador=0;
+	aux=L->inicio;
+	while (aux != NULL) {
+		contador++;
+		aux=aux->prox;
+	}
+	return contador;
+}
+
+void uniao (Lista *l1, Lista *l2, Lista *l3) {
+	//lembrando que l3 está vazia
+	//vamos usar o inserirNoFim para ficar na mesma sequência de L1 e l2
+	
+	no *aux = l1->inicio;
+	while (aux != NULL) {
+		inserirFim(l3, aux->dado);
+		aux=aux->prox;
+	}
+	
+	aux=l2->inicio;
+	while (aux != NULL) {
+		inserirFim(l3, aux->dado);
+		aux=aux->prox;
+	}
+
+}
+```
